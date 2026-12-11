@@ -3,19 +3,21 @@
 ## 1. Introduction
 
 The **Bookstore Inventory Management System** is a database-driven application developed using Python, Tkinter, and MySQL. It is designed to manage bookstore inventory and organize book-related information in a structured way.
+
+
 Main/ Book Inventory
 <img width="1917" height="992" alt="authors" src="https://github.com/user-attachments/assets/a5804d17-808a-4ae3-82bd-b2260553ed03" />
                                                   
-             Authors Management                                       
+Authors Management                                       
 <img width="1917" height="992" alt="authors" src="https://github.com/user-attachments/assets/aa71c559-fd8e-46ec-afe9-f0442d9d0e2b" />
                                                 
-      Categories Management                                               
+Categories Management                                               
 <img width="1911" height="997" alt="categories" src="https://github.com/user-attachments/assets/cab7d2bd-82b2-4eb8-b2c1-2f71807786b2" />
                                                 
-                          Publisher Management
-                            
+ Publisher Management                            
 <img width="1917" height="1022" alt="publishers" src="https://github.com/user-attachments/assets/a08ce014-2a44-4c79-b4ea-05b7624d20f9" />
-                                      Supplier Management          
+
+Supplier Management          
 <img width="1917" height="993" alt="image" src="https://github.com/user-attachments/assets/41fa9fec-04d3-44fc-a6c9-9612e40566ca" />
                                                   
 
