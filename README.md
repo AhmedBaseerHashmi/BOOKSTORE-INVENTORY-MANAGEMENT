@@ -73,7 +73,7 @@ These tables are connected through relationships to organize the data and retrie
 
 The application provides a graphical interface through which users can interact with the bookstore database.
 
-Screenshots of the application can be added here to demonstrate its functionality.
+The screenshots are available inside the repository.
 
 ## 7. Installation and Setup
 
